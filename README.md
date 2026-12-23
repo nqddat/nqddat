@@ -1,4 +1,4 @@
-Hi, I'm — Product Engineer @ ForgeCraft AI
+Hi, I'm Quang Duong — AI Product Engineer 
 
 I build internal web apps, workflow automations, and AI MVP rescues for SMEs and startups — turning messy spreadsheets, chat threads, and half-finished prototypes into reliable software.
 
